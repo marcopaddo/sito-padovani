@@ -3,6 +3,7 @@
 > Architetto con studio a Formigine (MO). Progetta e ristruttura case con il metodo Flusso Continuo (un solo interlocutore che dirige la squadra di artigiani) e insegna alle aziende a creare immagini e video con l'intelligenza artificiale.
 
 ## Pagine principali
+- [Recensioni](https://architettopadovani.com/recensioni/): recensioni di clienti e corsisti, da Google
 - [Home](https://architettopadovani.com/): ristrutturazioni, corsi AI, libro, chi sono, FAQ
 - [Quanto costa un architetto d'interni](https://architettopadovani.com/costi/): fasce di prezzo indicative per consulenza, rilievo, progetto 3D, direzione lavori
 - [Villa Serena](https://architettopadovani.com/villa-serena/): ristrutturazione a Montale Rangone
