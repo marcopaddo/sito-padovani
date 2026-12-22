@@ -107,6 +107,7 @@ section.alt .card{background:var(--ivory)}
 /* video */
 .video{display:grid;grid-template-columns:1.9fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
 .video video{width:100%;border-radius:10px;background:#000;aspect-ratio:16/9}
+.film{width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;background:var(--ivory);border:1px solid var(--line)}
 .video-side{display:flex;flex-direction:column;gap:18px}
 @media(max-width:900px){.video{grid-template-columns:1fr}}
 /* metodo */
@@ -164,7 +165,10 @@ footer a{text-decoration:none;border-bottom:1px solid #5A534C}
 </div>
 
 <section id="filmato"><div class="wrap">
-  <div class="video reveal">
+  <header class="sec-head reveal"><p class="label">Il film del progetto</p><h2>Com'era, come diventa</h2><p class="lead">Ti accompagno in zona giorno, camera e bagno, con il prima e il dopo di ogni ambiente.</p></header>
+  <video class="film reveal" controls preload="none" playsinline poster="assets/img/poster-film-progetto.jpg" aria-label="Film del progetto Via Pasteur, presentato da Marco Padovani"><source src="assets/video/film-progetto.mp4" type="video/mp4">Il tuo browser non supporta il video.</video>
+  <p class="cap" style="margin-top:14px">Durata 1 minuto e mezzo. Con voce e colonna sonora: si avvia con un clic.</p>
+  <div class="video sub reveal">
   <video controls preload="none" playsinline poster="assets/img/poster-filmato.jpg"><source src="assets/video/filmato.mp4" type="video/mp4">Il tuo browser non supporta il video.</video>
   <div class="video-side"><p class="label">Il filmato</p><h3>Via Pasteur 18 in movimento</h3><div class="row"><p class="label">Durata</p><p class="txt">70 secondi</p></div><div class="row"><p class="label">Sequenza</p><p class="txt">Living, cucina, camera, bagno e palestra.</p></div><p class="cap">Con colonna sonora: si avvia con un clic.</p></div>
 </div>
